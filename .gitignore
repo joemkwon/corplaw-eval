@@ -1,0 +1,60 @@
+# --- Secrets ---
+.env
+.env.local
+
+# --- Python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# --- Generated experiment data (regenerate via the pipeline; see README) ---
+results/
+logs/
+exports/
+exports_inspect/
+paper_outputs/
+archived/
+updated_files/
+
+# --- Run logs / scratch output ---
+*.out
+*.log
+*.tmp
+
+# --- Local-only run scripts (machine-specific paths) ---
+run_*.sh
+scripts/run_*.sh
+
+# --- One-off / scratch analysis scripts (not part of the released pipeline) ---
+scripts/export_inspect_for_human_comparison.py
+scripts/merge_gemini_pro_rerun.py
+scripts/rerun_gemini_pro_failed.py
+
+# --- Scratch notes / drafts (kept locally, not part of the public repo) ---
+analysis_chat_vs_inspect_comparison.md
+icml_abstract.txt
+icml_planning.txt
+*.pdf
+human_baseline_experiment.html
+
+# --- Editors / OS ---
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# --- Agent / project-private ---
+.claude/
+CLAUDE.md
